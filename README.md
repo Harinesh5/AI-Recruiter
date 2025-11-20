@@ -1,8 +1,8 @@
-# 🤖 AI Recruiter
+#  AI Recruiter
 
 An intelligent Python application that automates the formation of high-performance project teams. It combines **deterministic scoring** (based on skills, cost, availability) with **Generative AI (Google Gemini)** to act as an expert CTO, selecting the best candidates for specific roles and justifying the choices.
 
-## 🚀 Features
+##  Features
 
 * **Role-Based Logic:** Staffs teams based on specific roles (e.g., "Senior Backend Dev", "Project Manager") rather than generic keyword matching.
 * **Hybrid Intelligence:**
@@ -11,14 +11,14 @@ An intelligent Python application that automates the formation of high-performan
 * **PostgreSQL Database:** Uses a robust relational schema with JSONB fields for flexible skill requirements.
 * **Pydantic Models:** Ensures strong data validation and clean code architecture.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 * **Language:** Python 3.10+
 * **Database:** PostgreSQL
 * **AI Model:** Google Gemini 1.5 Flash (via `google-generativeai`)
 * **Key Libraries:** `psycopg`, `pydantic`, `python-dotenv`
 
-## ⚙️ Setup & Installation
+##  Setup & Installation
 
 1.  **Clone the repository**
     ```bash
@@ -52,7 +52,7 @@ An intelligent Python application that automates the formation of high-performan
     python main.py
     ```
 
-## 📊 How It Works
+##  How It Works
 
 1.  **Input:** The user defines a project with specific required roles, skills, dates, and budget.
 2.  **Filtering:** The system queries the SQL database to find available employees.
@@ -60,7 +60,7 @@ An intelligent Python application that automates the formation of high-performan
 4.  **Shortlisting:** The top 3 candidates for each role are selected.
 5.  **AI Reasoning:** The shortlist is sent to Gemini, which selects the final team and provides a text-based justification for every member selected.
 
-## 🔮 Future Improvements
+##  Future Improvements
 
 * Add a frontend UI using Streamlit.
 * Implement vector embeddings for semantic skill matching (e.g., matching "machine learning" to "data science").
